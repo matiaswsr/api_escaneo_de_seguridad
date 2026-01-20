@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Seguridad</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+    <div class="container mx-auto p-6">
+        <h1 class="text-3xl font-bold text-indigo-400 mb-6">🔐 Dashboard de Seguridad</h1>
+        
+        <div class="flex space-x-4 mb-6">
+            <input id="targetInput" type="text" placeholder="Ingrese IP o URL"
+                class="flex-1 p-3 rounded bg-gray-800 text-gray-100 border border-indigo-500 focus:outline-none focus:ring-2 focus:ring-green-400">
+            <button id="scanBtn"
+                class="px-6 py-3 bg-green-400 text-gray-900 font-bold rounded hover:bg-green-300 transition">
+                Escanear
+            </button>
+        </div>
+
+        <div id="results" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-4 bg-gray-800 rounded col-span-2 text-center text-indigo-400">
+                Ingrese una IP o URL y presione "Escanear"
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Notify.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/notify/0.4.2/notify.min.js"></script>
+    <!-- JS principal -->
+    <script src="main.js"></script>
+</body>
+</html>
